@@ -1,0 +1,190 @@
+proxies:
+  # 1. Латвия (Reality, tcp)
+  - name: "🇱🇻 Latvia [CIDR]"
+    type: vless
+    server: 104.165.205.15
+    port: 443
+    uuid: 91d0fa43-e557-43e7-a731-f0c3d1fb306a
+    flow: xtls-rprx-vision
+    network: tcp
+    tls: true
+    servername: l1.cloudgaming.one
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: ivgTfLR13A6xBsicIA28OPoav2tXlsstTTmGuETfnSk
+      short-id: 6d6f13013d3e1d0c
+
+  # 2. Швеция VK (Reality, tcp)
+  - name: "🇸🇪 Sweden VK [CIDR]"
+    type: vless
+    server: 109.120.188.54
+    port: 443
+    uuid: 4e5017e0-07da-48ef-a882-fa26a845ead6
+    flow: xtls-rprx-vision
+    network: tcp
+    tls: true
+    servername: ads.x5.ru
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 4woJiVyGtLro6qRQdUcM2EJDHI3CLOeeE-knmSHk8lE
+      short-id: 1ca44564cda56661
+
+  # 3. Бразилия (Reality, tcp)
+  - name: "🇧🇷 Brazil [CIDR]"
+    type: vless
+    server: 154.91.157.222
+    port: 8443
+    uuid: a65d1817-49a5-449f-81b8-37e6e179dc57
+    flow: xtls-rprx-vision
+    network: tcp
+    tls: true
+    servername: rbc.ru
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: _0HnraldEtXmJMu7t3nEm8VmQXkMWF7dX1Dmz5KceSw
+      short-id: e3152b486a086f4e
+
+  # 4. Казахстан (Reality, tcp)
+  - name: "🇰🇿 Kazakhstan [CIDR]"
+    type: vless
+    server: 176.12.79.68
+    port: 443
+    uuid: e8ca8d63-75f9-4714-9376-a09550168850
+    flow: xtls-rprx-vision
+    network: tcp
+    tls: true
+    servername: www.microsoft.com
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: kt4cbC7CPlUejOya00ZVxWxTg6j5MEh4VmEDysTWnjo
+      short-id: 6ba85179e30d4fc2
+
+  # 5. Швеция (Reality, tcp, второй)
+  - name: "🇸🇪 Sweden [CIDR]"
+    type: vless
+    server: 185.229.221.51
+    port: 443
+    uuid: fd09aa6b-34ee-4077-bcbd-836db83d5607
+    flow: xtls-rprx-vision
+    network: tcp
+    tls: true
+    servername: node.atlasbot.pro
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: PZxYWLD_Wn0yBml6wMzxW7pPQSN9jZXOzrwZscCBWUk
+      short-id: 48c25ea0d0d5
+
+  # 6. США (Reality, tcp)
+  - name: "🇺🇸 United States [CIDR]"
+    type: vless
+    server: 23.177.185.216
+    port: 443
+    uuid: f7166a73-c0d8-0001-8c33-00af87919774
+    flow: xtls-rprx-vision
+    network: tcp
+    tls: true
+    servername: max.ru
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: WWeAHWUVD-phmnjNJ823cer0c4CMIbEs08AhsuEZmDc
+      short-id: a696de84963656de
+
+  # 7. Нидерланды CDN (Reality, tcp)
+  - name: "🇳🇱 Netherlands CDN [CIDR]"
+    type: vless
+    server: 46.243.233.62
+    port: 2053
+    uuid: 5cad532b-6fd6-4eb5-b9d2-d21027c8ef8c
+    flow: xtls-rprx-vision
+    network: tcp
+    tls: true
+    servername: nl-t.vinnypuxtomoon.today
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: RwtMzZtTCmy9WRq3_27xeGF8-1l_qPXRVG3yIFp-6Go
+      short-id: c0d1d1776fed0f6d
+
+  # 8. Anycast-IP (YA) (Reality, tcp, safari fingerprint)
+  - name: "🌐 Anycast-IP YA [CIDR]"
+    type: vless
+    server: 51.250.97.18
+    port: 443
+    uuid: 7d53c184-4b46-42e8-875d-cf64b3aea1a3
+    flow: xtls-rprx-vision
+    network: tcp
+    tls: true
+    servername: cdp.x5.ru
+    client-fingerprint: safari
+    reality-opts:
+      public-key: wgXD4k3A16WR0aL63N9Mx8xoqFigJLyQWJXi-l3MPXI
+      short-id: 8ec792bfd725be8a
+
+  # 9. Нидерланды (Reality, tcp, второй)
+  - name: "🇳🇱 Netherlands [CIDR]"
+    type: vless
+    server: 68.209.56.54
+    port: 443
+    uuid: f64cab0a-75a4-44f1-b2f6-8ecc6c73c249
+    flow: xtls-rprx-vision
+    network: tcp
+    tls: true
+    servername: auto.buycloud.app
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: K3v40g4aiQoyyIYu8gJ347qCN7ZLFA61GQP_rRQYbG4
+      short-id: 0680ed8189fef83f
+
+  # 10. Латвия (TLS + WebSocket) – особый тип
+  - name: "🇱🇻 Latvia WS [CIDR]"
+    type: vless
+    server: l11.l-itx.info
+    port: 2053
+    uuid: f1a44ae4-20f9-4dd7-b60e-b4f2acecfdb4
+    network: ws
+    ws-opts:
+      path: /ws
+      headers:
+        Host: itx-server.digital
+    tls: true
+    servername: itx-server.digital
+    client-fingerprint: firefox
+    udp: true
+
+# Прокси-группы
+proxy-groups:
+  - name: "🔁 Ручной выбор"
+    type: select
+    proxies:
+      - "🇱🇻 Latvia [CIDR]"
+      - "🇸🇪 Sweden VK [CIDR]"
+      - "🇧🇷 Brazil [CIDR]"
+      - "🇰🇿 Kazakhstan [CIDR]"
+      - "🇸🇪 Sweden [CIDR]"
+      - "🇺🇸 United States [CIDR]"
+      - "🇳🇱 Netherlands CDN [CIDR]"
+      - "🌐 Anycast-IP YA [CIDR]"
+      - "🇳🇱 Netherlands [CIDR]"
+      - "🇱🇻 Latvia WS [CIDR]"
+      - DIRECT
+
+  - name: "⚡ Авто (наименьшая задержка)"
+    type: url-test
+    proxies:
+      - "🇱🇻 Latvia [CIDR]"
+      - "🇸🇪 Sweden VK [CIDR]"
+      - "🇧🇷 Brazil [CIDR]"
+      - "🇰🇿 Kazakhstan [CIDR]"
+      - "🇸🇪 Sweden [CIDR]"
+      - "🇺🇸 United States [CIDR]"
+      - "🇳🇱 Netherlands CDN [CIDR]"
+      - "🌐 Anycast-IP YA [CIDR]"
+      - "🇳🇱 Netherlands [CIDR]"
+      - "🇱🇻 Latvia WS [CIDR]"
+    url: "http://www.gstatic.com/generate_204"
+    interval: 300
+    tolerance: 50
+
+# Правила маршрутизации
+rules:
+  - GEOIP,CN,DIRECT      # Китайский трафик напрямую (опционально, можно удалить)
+  - MATCH,🔁 Ручной выбор
